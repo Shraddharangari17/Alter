@@ -1,0 +1,14 @@
+pyqt5
+pyttsx3
+SpeechRecognition
+pyaudio
+openai-whisper
+transformers
+torch
+accelerate
+sentencepiece
+requests
+numpy
+pandas
+scikit-learn
+python-dotenv
